@@ -1,0 +1,21 @@
+COLLECTION: (L-IRF) CODEMAP
+TITLE: "LOGPHY_AR_FT_CSTN"
+AUTHOR: ANCHOR
+PUBLISHER: Unknown Publisher
+DATE: ANCHOR
+URL: None
+
+-----------------------------------
+# Additional Metadata
+
+
+address: LOGPHY_AR_FT_CSTN
+BELOW: [[ANCHOR — UOBS_AR_FT_CSTN]]
+RIGHT: [[ANCHOR — LOGTX_R_CF_CSTN]]
+LEFT: [[ANCHOR — LOGPHY_AR_TS_CSTN]]
+ABOVE: [[ANCHOR — C5_UOBS_AR]]
+
+-----------------------------------
+WRITE BELOW ->
+
+
